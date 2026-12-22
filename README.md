@@ -24,4 +24,4 @@ BrightPath Academy is a modern tuition-centre website designed to present educat
 
 **Live Website:** [ https://madhanikaselvakumar.github.io/Brightpath-Academy/]
 
-**Source Code:** [Paste your GitHub repository link here]
+**Source Code:** [https://github.com/Madhanikaselvakumar/Brightpath-Academy]
