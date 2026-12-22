@@ -22,6 +22,6 @@ BrightPath Academy is a modern tuition-centre website designed to present educat
 
 **My Role:** Designed and developed the complete frontend using HTML, CSS and JavaScript.
 
-**Live Website:** [Paste your GitHub Pages link here]
+**Live Website:** [ https://madhanikaselvakumar.github.io/Brightpath-Academy/]
 
 **Source Code:** [Paste your GitHub repository link here]
